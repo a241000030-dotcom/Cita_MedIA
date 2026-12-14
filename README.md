@@ -40,12 +40,10 @@
 
 * **Herramienta y metodología:** Trello (tablero Kanban con enfoque híbrido ligero tipo Scrum).
 * **Trello:** [Trello](https://trello.com/invite/b/6abac448461e7fe2033674f5/ATTId72b337746694e42ed3bf386e363919a1CD4EB14/cita-medica-ia)
-* **Actividad principal / estado actual:** `[Completar actividad vigente o hito de U3]`
-* **PRs / ramas:** `[Indicar ramas o Pull Requests del repositorio]`
-
+  
 ---
 
-## 6. Revisión cruzada y continuidad
+## 5. Revisión cruzada y continuidad
 
 * **Pendientes de continuidad:** Confirmar con la clínica el software actual de agenda, horarios por médico, tasa histórica de ausentismo, preguntas frecuentes, normativa de privacidad de datos de salud y canal oficial para recordatorios/confirmaciones.
 * **Siguiente paso prioritario:** Validar los flujos conversacionales y reglas de contención (*guardrails*) frente a ambigüedad de fechas y consultas clínicas para evitar alucinaciones o reservas duplicadas antes de avanzar al desarrollo.
