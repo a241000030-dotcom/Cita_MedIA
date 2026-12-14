@@ -173,7 +173,7 @@ El proyecto cuenta con un proceso principal acotado (atención de información y
 
 ## H. Boceto y trazabilidad
 
-![Bocetos de pantallas de CitaMed-IA](./prototipo/boceto_CitaMed_IA.jpg)
+![Bocetos de pantallas de CitaMed-IA](./Prototipo/boceto_CitaMed_IA.jpg)
 
 | Requisito | Fuente | Necesidad | Comportamiento / Boceto | Observación |
 | :--- | :--- | :--- | :--- | :--- |
