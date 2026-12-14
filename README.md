@@ -32,7 +32,7 @@
 | :--- | :--- | :--- |
 | **U1** | Propuesta inicial, acta de organización inicial y comparativa de herramientas, metodología (Kanban híbrido) y dificultad técnica de IA. | [U1](https://github.com/a241000030-dotcom/Cita_MedIA/tree/main/docx/U1) |
 | **U2** | Delimitación del proceso, acuerdo del equipo, matriz de supuestos, indicadores y diagramas de flujo AS-IS y TO-BE. | [U2](https://github.com/a241000030-dotcom/Cita_MedIA/tree/main/docx/U2) |
-| **U3** | Requisitos individuales con criterios de aceptación (`RF-GUSTAVOANGEL-01` y `RF-GUSTAVOANGEL-02`) y catálogo del equipo. | `[Enlace a evidencias U3 en main]` |
+| **U3** | Requisitos individuales con criterios de aceptación (`RF-GUSTAVOANGEL-01` y `RF-GUSTAVOANGEL-02`) y catálogo del equipo. | [U3](https://github.com/a241000030-dotcom/Cita_MedIA/tree/main/docx/U3)` |
 
 ---
 
