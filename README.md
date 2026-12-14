@@ -36,22 +36,10 @@
 
 ---
 
-## 4. Originales y editables
-
-| Trabajo | Enlace al original o carpeta |
-| :--- | :--- |
-| **U1: Propuesta inicial, acta e investigación** | `[Enlace a originales/editables U1]` |
-| **U2: Procesos AS-IS y TO-BE** | Integrados en `U2-E01_FantasticFour_ModeloNegocio.pdf` (`[Enlace a editables si existen]`) |
-| **U3: Requisitos y criterios de aceptación** | `[Enlace a editables U3]` |
-
-> **Pruebas:** especificación de prueba de contención/reserva (`PR-01`) y criterios de aceptación definidos en documentación; ejecución y validación en entorno pendiente de confirmar en el repositorio.
-
----
-
-## 5. Seguimiento y colaboración
+## 4. Seguimiento y colaboración
 
 * **Herramienta y metodología:** Trello (tablero Kanban con enfoque híbrido ligero tipo Scrum).
-* **Trello:** `[Enlace al tablero del proyecto]`
+* **Trello:** [Trello](https://trello.com/invite/b/6abac448461e7fe2033674f5/ATTId72b337746694e42ed3bf386e363919a1CD4EB14/cita-medica-ia)
 * **Actividad principal / estado actual:** `[Completar actividad vigente o hito de U3]`
 * **PRs / ramas:** `[Indicar ramas o Pull Requests del repositorio]`
 
@@ -59,7 +47,5 @@
 
 ## 6. Revisión cruzada y continuidad
 
-* **Revisión cruzada:** `[Completar proyecto revisado / proyecto que revisó, si aplica]`
-* **Observaciones y decisiones:** `[Completar o referenciar documento/apartado]`
 * **Pendientes de continuidad:** Confirmar con la clínica el software actual de agenda, horarios por médico, tasa histórica de ausentismo, preguntas frecuentes, normativa de privacidad de datos de salud y canal oficial para recordatorios/confirmaciones.
 * **Siguiente paso prioritario:** Validar los flujos conversacionales y reglas de contención (*guardrails*) frente a ambigüedad de fechas y consultas clínicas para evitar alucinaciones o reservas duplicadas antes de avanzar al desarrollo.
