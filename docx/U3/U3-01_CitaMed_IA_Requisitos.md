@@ -196,7 +196,7 @@ El proyecto cuenta con un proceso principal acotado (atención de información y
 | Herramienta | Proveedor | Uso dentro del proyecto | Enlace |
 | :--- | :--- | :--- | :--- |
 | GitHub | GitHub, Inc. | Control de versiones, ramas, Pull Requests y repositorio documental | https://github.com/a241000030-dotcom/Cita_MedIA |
-| Trello | Atlassian | Tablero Kanban de actividades, estados y responsables | `[[Completar enlace de Trello]](https://trello.com/invite/b/6abac448461e7fe2033674f5/ATTId72b337746694e42ed3bf386e363919a1CD4EB14/cita-medica-ia)` |
+| Trello | Atlassian | Tablero Kanban de actividades, estados y responsables | (https://trello.com/invite/b/6abac448461e7fe2033674f5/ATTId72b337746694e42ed3bf386e363919a1CD4EB14/cita-medica-ia) |
 
 ### I.3 Documentos de apoyo
 - Documentos de organización inicial, investigación técnica y modelo de negocio de CitaMed-IA, junto con el boceto de pantallas de la Unidad 3.
