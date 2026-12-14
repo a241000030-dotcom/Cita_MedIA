@@ -57,7 +57,7 @@ Definir los requisitos funcionales, no funcionales, reglas del dominio, criterio
 | F-01 | Acta de organización inicial (`U1-E01`) | 10/09/2026 | Definición de roles, tres funciones clave, datos mínimos de entrada y salida y riesgos de alucinación o interpretación de fechas relativas. | Documentada | `U1_E01_Acta_Organizacion_Inicial_Equipo_CitaMed-IA.pdf` |
 | F-02 | Investigación de herramienta, metodología y dificultad técnica (`C6-A01`) | 15/09/2026 | Selección de Trello y enfoque híbrido Kanban; análisis de NLP, almacenamiento seguro y *guardrails* para evitar diagnósticos médicos. | Documentada | `CitaMed-IA_C6-A01_Investigacion.pdf` |
 | F-03 | Modelo de negocio y procesos AS-IS / TO-BE (`U2-E01`) | 07/10/2026 (entrega 27/10/2026) | Diagnóstico del proceso manual en recepción, delimitación del alcance, indicadores, supuestos, `REQ-01`, `PR-01` y diagramas AS-IS y TO-BE. | Documentada | `U2-E01_FantasticFour_ModeloNegocio.pdf` |
-| F-04 | Bocetos de interfaz de usuario (`U3`) | 14/12/2026 | Pantallas iniciales de inicio de sesión, chat de agendamiento, aviso de contención con selector de horario, confirmación con mapa/recordatorio por WhatsApp y menú principal. | En revisión | `./prototipo/bocetos_citamed_ia.jpg` |
+| F-04 | Bocetos de interfaz de usuario (`U3`) | 14/12/2026 | Pantallas iniciales de inicio de sesión, chat de agendamiento, aviso de contención con selector de horario, confirmación con mapa/recordatorio por WhatsApp y menú principal. | En revisión | `./prototipo/boceto_CitaMed_IA.jpg` |
 
 ### B.2 Necesidades identificadas
 
@@ -173,7 +173,7 @@ El proyecto cuenta con un proceso principal acotado (atención de información y
 
 ## H. Boceto y trazabilidad
 
-![Bocetos de pantallas de CitaMed-IA](./prototipo/bocetos_citamed_ia.jpg)
+![Bocetos de pantallas de CitaMed-IA](./prototipo/boceto_CitaMed_IA.jpg)
 
 | Requisito | Fuente | Necesidad | Comportamiento / Boceto | Observación |
 | :--- | :--- | :--- | :--- | :--- |
@@ -189,14 +189,14 @@ El proyecto cuenta con un proceso principal acotado (atención de información y
 - **F-01.** `U1_E01_Acta_Organizacion_Inicial_Equipo_CitaMed-IA.pdf` (10/09/2026).
 - **F-02.** `CitaMed-IA_C6-A01_Investigacion.pdf` (15/09/2026).
 - **F-03.** `U2-E01_FantasticFour_ModeloNegocio.pdf` (07/10/2026 / 27/10/2026).
-- **F-04.** Bocetos de interfaz de CitaMed-IA (`./prototipo/bocetos_citamed_ia.jpg`).
+- **F-04.** Bocetos de interfaz de CitaMed-IA (`./prototipo/boceto_CitaMed_IA.jpg`).
 
 ### I.2 Herramientas utilizadas
 
 | Herramienta | Proveedor | Uso dentro del proyecto | Enlace |
 | :--- | :--- | :--- | :--- |
 | GitHub | GitHub, Inc. | Control de versiones, ramas, Pull Requests y repositorio documental | https://github.com/a241000030-dotcom/Cita_MedIA |
-| Trello | Atlassian | Tablero Kanban de actividades, estados y responsables | `[Completar enlace de Trello]` |
+| Trello | Atlassian | Tablero Kanban de actividades, estados y responsables | (https://trello.com/invite/b/6abac448461e7fe2033674f5/ATTId72b337746694e42ed3bf386e363919a1CD4EB14/cita-medica-ia) |
 
 ### I.3 Documentos de apoyo
 - Documentos de organización inicial, investigación técnica y modelo de negocio de CitaMed-IA, junto con el boceto de pantallas de la Unidad 3.
