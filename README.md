@@ -30,7 +30,7 @@
 
 | Unidad | Qué se trabajó y qué se logró | Enlace real |
 | :--- | :--- | :--- |
-| **U1** | Propuesta inicial, acta de organización inicial y comparativa de herramientas, metodología (Kanban híbrido) y dificultad técnica de IA. | ./docx/U1/ |
+| **U1** | Propuesta inicial, acta de organización inicial y comparativa de herramientas, metodología (Kanban híbrido) y dificultad técnica de IA. | [U1](https://github.com/a241000030-dotcom/Cita_MedIA/tree/main/docx/U1) |
 | **U2** | Delimitación del proceso, acuerdo del equipo, matriz de supuestos, indicadores y diagramas de flujo AS-IS y TO-BE. | `[Enlace a evidencias U2 en main]` |
 | **U3** | Requisitos individuales con criterios de aceptación (`RF-GUSTAVOANGEL-01` y `RF-GUSTAVOANGEL-02`) y catálogo del equipo. | `[Enlace a evidencias U3 en main]` |
 
